@@ -1,1 +1,1 @@
-# GBA-Emulator
+# GB-Emulator
